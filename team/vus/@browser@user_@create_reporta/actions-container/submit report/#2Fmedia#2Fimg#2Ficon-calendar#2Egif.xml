@@ -1,28 +1,28 @@
 <http-page executeResourcesDynamically="false"
     forceEncodingForDynamicResources="false"
     name="/media/img/icon-calendar.gif" playRequestsSequentially="false"
-    recordedArtifactZipFileName="team/vus/@browser@user_@create_reporta/%resources%/recorded-artifacts/94fc97ca-7f21-4a71-ba31-a00568f537b7.zip"
+    recordedArtifactZipFileName="team/vus/@browser@user_@create_reporta/%resources%/recorded-artifacts/3c775328-ddff-4ca5-ace7-790e38d5823e.zip"
     slaProfileEnabled="false" thinkTime="746"
     thinkTimeMode="MODE_SIMPLE_THINK_TIME" thinkTimeRangeEnd=""
-    thinkTimeRangeStart="" uid="94fc97ca-7f21-4a71-ba31-a00568f537b7">
-    <embedded-action>0359aec3-ded0-45d1-9609-c7704287f789</embedded-action>
-    <embedded-action>1146f7f9-e3c1-4243-ac2d-3ae3ee4b27e8</embedded-action>
-    <embedded-action>e1e0c9ec-3665-434a-b65b-b8316239a43f</embedded-action>
-    <embedded-action>41e19995-9731-41b6-a0ad-b9a60a5ddef9</embedded-action>
-    <embedded-action>7c663eb4-e485-4447-b87f-450cece0f073</embedded-action>
-    <embedded-action>51edc097-207f-4039-add1-2796cf51d9c8</embedded-action>
-    <embedded-action>e104f62b-a486-4f86-8547-f772d04598b0</embedded-action>
-    <embedded-action>4b697c42-f545-4475-9943-15e37cab94ba</embedded-action>
-    <embedded-action>5b85273c-d93b-4a64-8897-582cfc415f4b</embedded-action>
-    <embedded-action>66e43d17-c06a-4546-98b3-c1b887c4b8ae</embedded-action>
-    <embedded-action>30229f0d-ac31-47d5-85cc-174b49e78e17</embedded-action>
-    <embedded-action>47d84721-d382-4609-8b72-5772f03246b3</embedded-action>
-    <embedded-action>6f7ff315-0b5b-4b7f-9e85-f7a8f3dd1c1c</embedded-action>
-    <embedded-action>7f947fce-bb58-4bad-a180-dbb1822e63a4</embedded-action>
-    <embedded-action>4a0e5d84-71dd-4876-bb30-7164430c73d7</embedded-action>
-    <embedded-action>c34b1fb2-6733-4089-94aa-ea02df3e7c65</embedded-action>
-    <embedded-action>82d7a53e-44f0-4a1b-9703-f5b0a67a307e</embedded-action>
-    <embedded-action>0dd3dd14-76bc-44a7-8fe1-208d415007bd</embedded-action>
+    thinkTimeRangeStart="" uid="3c775328-ddff-4ca5-ace7-790e38d5823e">
+    <embedded-action>c82bf7f7-887f-477f-b19e-9f972a6b3321</embedded-action>
+    <embedded-action>bf673495-aab1-4625-97c2-7ed5178bf11e</embedded-action>
+    <embedded-action>459b8c92-8968-4430-9b57-b9af898575d5</embedded-action>
+    <embedded-action>faa4949d-c5d1-40a9-98a8-4108613dc4f8</embedded-action>
+    <embedded-action>bff04662-e0a6-408d-9adc-0df5fd83f749</embedded-action>
+    <embedded-action>6bb604cf-eaf5-4243-9b25-4559c46597a9</embedded-action>
+    <embedded-action>0c6cef55-2972-4e87-934c-6402de81a998</embedded-action>
+    <embedded-action>18accbc8-8366-443e-aa47-47d8ff2213cd</embedded-action>
+    <embedded-action>669bfbc5-6f1d-4ae4-b360-2744594dc8cc</embedded-action>
+    <embedded-action>dff44041-909c-467d-816d-d5eb19fbdb39</embedded-action>
+    <embedded-action>9b7b01ac-bbbf-4227-8d58-a850a0a1b8c0</embedded-action>
+    <embedded-action>1b9d8ca3-ab17-4e5b-8d0f-6c37486ce6f3</embedded-action>
+    <embedded-action>c6a6605c-8a20-419e-9e94-6f0b2eb493fc</embedded-action>
+    <embedded-action>7a57cbb5-7028-4e23-b933-50bedf230713</embedded-action>
+    <embedded-action>4f6c2cae-7d49-42ca-ba28-77c167bed7d5</embedded-action>
+    <embedded-action>5b8ff5e9-127e-4705-b560-57ec6ce128a0</embedded-action>
+    <embedded-action>42240f53-7f60-426b-8b40-63160dd5536b</embedded-action>
+    <embedded-action>82c49f6a-0b5c-4e6d-84c1-e6c7e2488245</embedded-action>
     <screenshotFileDescription>recorded-screenshots/sc_c66af0cf-5afc-4b69-ba22-762316d12b17.jpg</screenshotFileDescription>
 </http-page>
 <http-action actionType="1" contentType="image/gif"
@@ -34,10 +34,10 @@
     linkExtractorSeveralMatchPolicy="1" linkExtractorType="6"
     method="GET" name="/media/img/icon-calendar.gif"
     path="/media/img/icon-calendar.gif" postType="1"
-    recordedArtifactZipFileName="team/vus/@browser@user_@create_reporta/%resources%/recorded-artifacts/94fc97ca-7f21-4a71-ba31-a00568f537b7.zip"
+    recordedArtifactZipFileName="team/vus/@browser@user_@create_reporta/%resources%/recorded-artifacts/3c775328-ddff-4ca5-ace7-790e38d5823e.zip"
     recordedResponseCode="200" recordedResponseTime="7" responseSize="0"
     serverUid="sampledemo.neotys.com" slaProfileEnabled="false"
-    uid="0359aec3-ded0-45d1-9609-c7704287f789" useKeepAlive="true">
+    uid="c82bf7f7-887f-477f-b19e-9f972a6b3321" useKeepAlive="true">
     <responsePageFileDescription>recorded-responses/res_89d0d9c0-b37f-4ebf-a99a-4bda0fd6ddc3.gif</responsePageFileDescription>
     <requestContentFileDescription>recorded-requests/req_89d0d9c0-b37f-4ebf-a99a-4bda0fd6ddc3.txt</requestContentFileDescription>
     <header name="Accept" value="image/png, image/svg+xml, image/*;q=0.8, */*;q=0.5"/>
@@ -69,10 +69,10 @@ Content-Type: image/gif</responseHeaders>
     linkExtractorSeveralMatchPolicy="1" linkExtractorType="6"
     method="GET" name="/media/img/icon-plus.gif"
     path="/media/img/icon-plus.gif" postType="1"
-    recordedArtifactZipFileName="team/vus/@browser@user_@create_reporta/%resources%/recorded-artifacts/94fc97ca-7f21-4a71-ba31-a00568f537b7.zip"
+    recordedArtifactZipFileName="team/vus/@browser@user_@create_reporta/%resources%/recorded-artifacts/3c775328-ddff-4ca5-ace7-790e38d5823e.zip"
     recordedResponseCode="200" recordedResponseTime="6" responseSize="0"
     serverUid="sampledemo.neotys.com" slaProfileEnabled="false"
-    uid="1146f7f9-e3c1-4243-ac2d-3ae3ee4b27e8" useKeepAlive="true">
+    uid="bf673495-aab1-4625-97c2-7ed5178bf11e" useKeepAlive="true">
     <responsePageFileDescription>recorded-responses/res_0d966a5b-6201-47f8-8133-f5506e3d9f1c.gif</responsePageFileDescription>
     <requestContentFileDescription>recorded-requests/req_0d966a5b-6201-47f8-8133-f5506e3d9f1c.txt</requestContentFileDescription>
     <header name="Accept" value="image/png, image/svg+xml, image/*;q=0.8, */*;q=0.5"/>
@@ -104,10 +104,10 @@ Content-Type: image/gif</responseHeaders>
     linkExtractorSeveralMatchPolicy="1" linkExtractorType="6"
     method="GET" name="/media/img/openlayers/marker.png"
     path="/media/img/openlayers/marker.png" postType="1"
-    recordedArtifactZipFileName="team/vus/@browser@user_@create_reporta/%resources%/recorded-artifacts/94fc97ca-7f21-4a71-ba31-a00568f537b7.zip"
+    recordedArtifactZipFileName="team/vus/@browser@user_@create_reporta/%resources%/recorded-artifacts/3c775328-ddff-4ca5-ace7-790e38d5823e.zip"
     recordedResponseCode="200" recordedResponseTime="7" responseSize="0"
     serverUid="sampledemo.neotys.com" slaProfileEnabled="false"
-    uid="e1e0c9ec-3665-434a-b65b-b8316239a43f" useKeepAlive="true">
+    uid="459b8c92-8968-4430-9b57-b9af898575d5" useKeepAlive="true">
     <responsePageFileDescription>recorded-responses/res_1f658345-d99b-4eab-a509-7d4d5d9d1d42.png</responsePageFileDescription>
     <requestContentFileDescription>recorded-requests/req_1f658345-d99b-4eab-a509-7d4d5d9d1d42.txt</requestContentFileDescription>
     <header name="Accept" value="image/png, image/svg+xml, image/*;q=0.8, */*;q=0.5"/>
@@ -141,10 +141,10 @@ Content-Type: image/png</responseHeaders>
     name="/media/img/colorpicker/colorpicker_background.png"
     path="/media/img/colorpicker/colorpicker_background.png"
     postType="1"
-    recordedArtifactZipFileName="team/vus/@browser@user_@create_reporta/%resources%/recorded-artifacts/94fc97ca-7f21-4a71-ba31-a00568f537b7.zip"
+    recordedArtifactZipFileName="team/vus/@browser@user_@create_reporta/%resources%/recorded-artifacts/3c775328-ddff-4ca5-ace7-790e38d5823e.zip"
     recordedResponseCode="200" recordedResponseTime="512"
     responseSize="0" serverUid="sampledemo.neotys.com"
-    slaProfileEnabled="false" uid="41e19995-9731-41b6-a0ad-b9a60a5ddef9" useKeepAlive="true">
+    slaProfileEnabled="false" uid="faa4949d-c5d1-40a9-98a8-4108613dc4f8" useKeepAlive="true">
     <responsePageFileDescription>recorded-responses/res_3b3a5181-ffc2-4f5f-8603-c2550f0c79ff.png</responsePageFileDescription>
     <requestContentFileDescription>recorded-requests/req_3b3a5181-ffc2-4f5f-8603-c2550f0c79ff.txt</requestContentFileDescription>
     <header name="Accept" value="image/png, image/svg+xml, image/*;q=0.8, */*;q=0.5"/>
@@ -176,10 +176,10 @@ Content-Type: image/png</responseHeaders>
     linkExtractorSeveralMatchPolicy="1" linkExtractorType="6"
     method="GET" name="/media/img/colorpicker/colorpicker_rgb_g.png"
     path="/media/img/colorpicker/colorpicker_rgb_g.png" postType="1"
-    recordedArtifactZipFileName="team/vus/@browser@user_@create_reporta/%resources%/recorded-artifacts/94fc97ca-7f21-4a71-ba31-a00568f537b7.zip"
+    recordedArtifactZipFileName="team/vus/@browser@user_@create_reporta/%resources%/recorded-artifacts/3c775328-ddff-4ca5-ace7-790e38d5823e.zip"
     recordedResponseCode="200" recordedResponseTime="1538"
     responseSize="0" serverUid="sampledemo.neotys.com"
-    slaProfileEnabled="false" uid="7c663eb4-e485-4447-b87f-450cece0f073" useKeepAlive="true">
+    slaProfileEnabled="false" uid="bff04662-e0a6-408d-9adc-0df5fd83f749" useKeepAlive="true">
     <responsePageFileDescription>recorded-responses/res_868ff352-ebe3-473a-b906-bd4dc0dd19e0.png</responsePageFileDescription>
     <requestContentFileDescription>recorded-requests/req_868ff352-ebe3-473a-b906-bd4dc0dd19e0.txt</requestContentFileDescription>
     <header name="Accept" value="image/png, image/svg+xml, image/*;q=0.8, */*;q=0.5"/>
@@ -211,10 +211,10 @@ Content-Type: image/png</responseHeaders>
     linkExtractorSeveralMatchPolicy="1" linkExtractorType="6"
     method="GET" name="/media/img/colorpicker/colorpicker_rgb_b.png"
     path="/media/img/colorpicker/colorpicker_rgb_b.png" postType="1"
-    recordedArtifactZipFileName="team/vus/@browser@user_@create_reporta/%resources%/recorded-artifacts/94fc97ca-7f21-4a71-ba31-a00568f537b7.zip"
+    recordedArtifactZipFileName="team/vus/@browser@user_@create_reporta/%resources%/recorded-artifacts/3c775328-ddff-4ca5-ace7-790e38d5823e.zip"
     recordedResponseCode="200" recordedResponseTime="2582"
     responseSize="0" serverUid="sampledemo.neotys.com"
-    slaProfileEnabled="false" uid="51edc097-207f-4039-add1-2796cf51d9c8" useKeepAlive="true">
+    slaProfileEnabled="false" uid="6bb604cf-eaf5-4243-9b25-4559c46597a9" useKeepAlive="true">
     <responsePageFileDescription>recorded-responses/res_2964d060-d181-41ea-9364-c9af8e278194.png</responsePageFileDescription>
     <requestContentFileDescription>recorded-requests/req_2964d060-d181-41ea-9364-c9af8e278194.txt</requestContentFileDescription>
     <header name="Accept" value="image/png, image/svg+xml, image/*;q=0.8, */*;q=0.5"/>
@@ -246,10 +246,10 @@ Content-Type: image/png</responseHeaders>
     linkExtractorSeveralMatchPolicy="1" linkExtractorType="6"
     method="GET" name="/media/img/colorpicker/colorpicker_hsb_h.png"
     path="/media/img/colorpicker/colorpicker_hsb_h.png" postType="1"
-    recordedArtifactZipFileName="team/vus/@browser@user_@create_reporta/%resources%/recorded-artifacts/94fc97ca-7f21-4a71-ba31-a00568f537b7.zip"
+    recordedArtifactZipFileName="team/vus/@browser@user_@create_reporta/%resources%/recorded-artifacts/3c775328-ddff-4ca5-ace7-790e38d5823e.zip"
     recordedResponseCode="200" recordedResponseTime="510"
     responseSize="0" serverUid="sampledemo.neotys.com"
-    slaProfileEnabled="false" uid="e104f62b-a486-4f86-8547-f772d04598b0" useKeepAlive="true">
+    slaProfileEnabled="false" uid="0c6cef55-2972-4e87-934c-6402de81a998" useKeepAlive="true">
     <responsePageFileDescription>recorded-responses/res_097f0751-7e06-4bc2-bdcd-cfc3640f89c9.png</responsePageFileDescription>
     <requestContentFileDescription>recorded-requests/req_097f0751-7e06-4bc2-bdcd-cfc3640f89c9.txt</requestContentFileDescription>
     <header name="Accept" value="image/png, image/svg+xml, image/*;q=0.8, */*;q=0.5"/>
@@ -281,10 +281,10 @@ Content-Type: image/png</responseHeaders>
     linkExtractorSeveralMatchPolicy="1" linkExtractorType="6"
     method="GET" name="/media/img/openlayers/editing_tool_bar.png"
     path="/media/img/openlayers/editing_tool_bar.png" postType="1"
-    recordedArtifactZipFileName="team/vus/@browser@user_@create_reporta/%resources%/recorded-artifacts/94fc97ca-7f21-4a71-ba31-a00568f537b7.zip"
+    recordedArtifactZipFileName="team/vus/@browser@user_@create_reporta/%resources%/recorded-artifacts/3c775328-ddff-4ca5-ace7-790e38d5823e.zip"
     recordedResponseCode="200" recordedResponseTime="525"
     responseSize="0" serverUid="sampledemo.neotys.com"
-    slaProfileEnabled="false" uid="4b697c42-f545-4475-9943-15e37cab94ba" useKeepAlive="true">
+    slaProfileEnabled="false" uid="18accbc8-8366-443e-aa47-47d8ff2213cd" useKeepAlive="true">
     <responsePageFileDescription>recorded-responses/res_17994982-bd47-4a79-95ce-8dca26d7ae88.png</responsePageFileDescription>
     <requestContentFileDescription>recorded-requests/req_17994982-bd47-4a79-95ce-8dca26d7ae88.txt</requestContentFileDescription>
     <header name="Accept" value="image/png, image/svg+xml, image/*;q=0.8, */*;q=0.5"/>
@@ -316,10 +316,10 @@ Content-Type: image/png</responseHeaders>
     linkExtractorSeveralMatchPolicy="1" linkExtractorType="6"
     method="GET" name="/media/img/colorpicker/colorpicker_hsb_s.png"
     path="/media/img/colorpicker/colorpicker_hsb_s.png" postType="1"
-    recordedArtifactZipFileName="team/vus/@browser@user_@create_reporta/%resources%/recorded-artifacts/94fc97ca-7f21-4a71-ba31-a00568f537b7.zip"
+    recordedArtifactZipFileName="team/vus/@browser@user_@create_reporta/%resources%/recorded-artifacts/3c775328-ddff-4ca5-ace7-790e38d5823e.zip"
     recordedResponseCode="200" recordedResponseTime="1037"
     responseSize="0" serverUid="sampledemo.neotys.com"
-    slaProfileEnabled="false" uid="5b85273c-d93b-4a64-8897-582cfc415f4b" useKeepAlive="true">
+    slaProfileEnabled="false" uid="669bfbc5-6f1d-4ae4-b360-2744594dc8cc" useKeepAlive="true">
     <responsePageFileDescription>recorded-responses/res_3e8ad956-4e1f-4941-af52-e380a8fc774c.png</responsePageFileDescription>
     <requestContentFileDescription>recorded-requests/req_3e8ad956-4e1f-4941-af52-e380a8fc774c.txt</requestContentFileDescription>
     <header name="Accept" value="image/png, image/svg+xml, image/*;q=0.8, */*;q=0.5"/>
@@ -351,10 +351,10 @@ Content-Type: image/png</responseHeaders>
     linkExtractorSeveralMatchPolicy="1" linkExtractorType="6"
     method="GET" name="/media/img/colorpicker/colorpicker_hsb_b.png"
     path="/media/img/colorpicker/colorpicker_hsb_b.png" postType="1"
-    recordedArtifactZipFileName="team/vus/@browser@user_@create_reporta/%resources%/recorded-artifacts/94fc97ca-7f21-4a71-ba31-a00568f537b7.zip"
+    recordedArtifactZipFileName="team/vus/@browser@user_@create_reporta/%resources%/recorded-artifacts/3c775328-ddff-4ca5-ace7-790e38d5823e.zip"
     recordedResponseCode="200" recordedResponseTime="1025"
     responseSize="0" serverUid="sampledemo.neotys.com"
-    slaProfileEnabled="false" uid="66e43d17-c06a-4546-98b3-c1b887c4b8ae" useKeepAlive="true">
+    slaProfileEnabled="false" uid="dff44041-909c-467d-816d-d5eb19fbdb39" useKeepAlive="true">
     <responsePageFileDescription>recorded-responses/res_1854255b-c434-4695-ad4f-7b5a2a4ee6e4.png</responsePageFileDescription>
     <requestContentFileDescription>recorded-requests/req_1854255b-c434-4695-ad4f-7b5a2a4ee6e4.txt</requestContentFileDescription>
     <header name="Accept" value="image/png, image/svg+xml, image/*;q=0.8, */*;q=0.5"/>
@@ -386,10 +386,10 @@ Content-Type: image/png</responseHeaders>
     linkExtractorSeveralMatchPolicy="1" linkExtractorType="6"
     method="GET" name="/media/img/colorpicker/colorpicker_rgb_r.png"
     path="/media/img/colorpicker/colorpicker_rgb_r.png" postType="1"
-    recordedArtifactZipFileName="team/vus/@browser@user_@create_reporta/%resources%/recorded-artifacts/94fc97ca-7f21-4a71-ba31-a00568f537b7.zip"
+    recordedArtifactZipFileName="team/vus/@browser@user_@create_reporta/%resources%/recorded-artifacts/3c775328-ddff-4ca5-ace7-790e38d5823e.zip"
     recordedResponseCode="200" recordedResponseTime="2070"
     responseSize="0" serverUid="sampledemo.neotys.com"
-    slaProfileEnabled="false" uid="30229f0d-ac31-47d5-85cc-174b49e78e17" useKeepAlive="true">
+    slaProfileEnabled="false" uid="9b7b01ac-bbbf-4227-8d58-a850a0a1b8c0" useKeepAlive="true">
     <responsePageFileDescription>recorded-responses/res_6c9d9434-c7b8-4ac2-8779-9632ae379f7e.png</responsePageFileDescription>
     <requestContentFileDescription>recorded-requests/req_6c9d9434-c7b8-4ac2-8779-9632ae379f7e.txt</requestContentFileDescription>
     <header name="Accept" value="image/png, image/svg+xml, image/*;q=0.8, */*;q=0.5"/>
@@ -421,10 +421,10 @@ Content-Type: image/png</responseHeaders>
     linkExtractorSeveralMatchPolicy="1" linkExtractorType="6"
     method="GET" name="/media/img/colorpicker/colorpicker_hex.png"
     path="/media/img/colorpicker/colorpicker_hex.png" postType="1"
-    recordedArtifactZipFileName="team/vus/@browser@user_@create_reporta/%resources%/recorded-artifacts/94fc97ca-7f21-4a71-ba31-a00568f537b7.zip"
+    recordedArtifactZipFileName="team/vus/@browser@user_@create_reporta/%resources%/recorded-artifacts/3c775328-ddff-4ca5-ace7-790e38d5823e.zip"
     recordedResponseCode="200" recordedResponseTime="1545"
     responseSize="0" serverUid="sampledemo.neotys.com"
-    slaProfileEnabled="false" uid="47d84721-d382-4609-8b72-5772f03246b3" useKeepAlive="true">
+    slaProfileEnabled="false" uid="1b9d8ca3-ab17-4e5b-8d0f-6c37486ce6f3" useKeepAlive="true">
     <responsePageFileDescription>recorded-responses/res_c0460ddd-8509-4424-aede-e086a833a2f5.png</responsePageFileDescription>
     <requestContentFileDescription>recorded-requests/req_c0460ddd-8509-4424-aede-e086a833a2f5.txt</requestContentFileDescription>
     <header name="Accept" value="image/png, image/svg+xml, image/*;q=0.8, */*;q=0.5"/>
@@ -456,10 +456,10 @@ Content-Type: image/png</responseHeaders>
     linkExtractorSeveralMatchPolicy="1" linkExtractorType="6"
     method="GET" name="/media/img/treeview-default-line.gif"
     path="/media/img/treeview-default-line.gif" postType="1"
-    recordedArtifactZipFileName="team/vus/@browser@user_@create_reporta/%resources%/recorded-artifacts/94fc97ca-7f21-4a71-ba31-a00568f537b7.zip"
+    recordedArtifactZipFileName="team/vus/@browser@user_@create_reporta/%resources%/recorded-artifacts/3c775328-ddff-4ca5-ace7-790e38d5823e.zip"
     recordedResponseCode="200" recordedResponseTime="1550"
     responseSize="0" serverUid="sampledemo.neotys.com"
-    slaProfileEnabled="false" uid="6f7ff315-0b5b-4b7f-9e85-f7a8f3dd1c1c" useKeepAlive="true">
+    slaProfileEnabled="false" uid="c6a6605c-8a20-419e-9e94-6f0b2eb493fc" useKeepAlive="true">
     <responsePageFileDescription>recorded-responses/res_3ae59916-790c-4137-88ab-66f2d1156ba8.gif</responsePageFileDescription>
     <requestContentFileDescription>recorded-requests/req_3ae59916-790c-4137-88ab-66f2d1156ba8.txt</requestContentFileDescription>
     <header name="Accept" value="image/png, image/svg+xml, image/*;q=0.8, */*;q=0.5"/>
@@ -491,10 +491,10 @@ Content-Type: image/gif</responseHeaders>
     linkExtractorSeveralMatchPolicy="1" linkExtractorType="6"
     method="GET" name="/media/img/colorpicker/colorpicker_overlay.png"
     path="/media/img/colorpicker/colorpicker_overlay.png" postType="1"
-    recordedArtifactZipFileName="team/vus/@browser@user_@create_reporta/%resources%/recorded-artifacts/94fc97ca-7f21-4a71-ba31-a00568f537b7.zip"
+    recordedArtifactZipFileName="team/vus/@browser@user_@create_reporta/%resources%/recorded-artifacts/3c775328-ddff-4ca5-ace7-790e38d5823e.zip"
     recordedResponseCode="200" recordedResponseTime="1564"
     responseSize="0" serverUid="sampledemo.neotys.com"
-    slaProfileEnabled="false" uid="7f947fce-bb58-4bad-a180-dbb1822e63a4" useKeepAlive="true">
+    slaProfileEnabled="false" uid="7a57cbb5-7028-4e23-b933-50bedf230713" useKeepAlive="true">
     <responsePageFileDescription>recorded-responses/res_aea9faeb-5a69-49a8-9c75-b0053c2652a3.png</responsePageFileDescription>
     <requestContentFileDescription>recorded-requests/req_aea9faeb-5a69-49a8-9c75-b0053c2652a3.txt</requestContentFileDescription>
     <header name="Accept" value="image/png, image/svg+xml, image/*;q=0.8, */*;q=0.5"/>
@@ -526,10 +526,10 @@ Content-Type: image/png</responseHeaders>
     linkExtractorSeveralMatchPolicy="1" linkExtractorType="6"
     method="GET" name="/media/img/colorpicker/colorpicker_select.gif"
     path="/media/img/colorpicker/colorpicker_select.gif" postType="1"
-    recordedArtifactZipFileName="team/vus/@browser@user_@create_reporta/%resources%/recorded-artifacts/94fc97ca-7f21-4a71-ba31-a00568f537b7.zip"
+    recordedArtifactZipFileName="team/vus/@browser@user_@create_reporta/%resources%/recorded-artifacts/3c775328-ddff-4ca5-ace7-790e38d5823e.zip"
     recordedResponseCode="200" recordedResponseTime="2487"
     responseSize="0" serverUid="sampledemo.neotys.com"
-    slaProfileEnabled="false" uid="4a0e5d84-71dd-4876-bb30-7164430c73d7" useKeepAlive="true">
+    slaProfileEnabled="false" uid="4f6c2cae-7d49-42ca-ba28-77c167bed7d5" useKeepAlive="true">
     <responsePageFileDescription>recorded-responses/res_41067ea0-ae0d-4384-b359-c1700d265e57.gif</responsePageFileDescription>
     <requestContentFileDescription>recorded-requests/req_41067ea0-ae0d-4384-b359-c1700d265e57.txt</requestContentFileDescription>
     <header name="Accept" value="image/png, image/svg+xml, image/*;q=0.8, */*;q=0.5"/>
@@ -561,10 +561,10 @@ Content-Type: image/gif</responseHeaders>
     linkExtractorSeveralMatchPolicy="1" linkExtractorType="6"
     method="GET" name="/media/img/colorpicker/colorpicker_indic.gif"
     path="/media/img/colorpicker/colorpicker_indic.gif" postType="1"
-    recordedArtifactZipFileName="team/vus/@browser@user_@create_reporta/%resources%/recorded-artifacts/94fc97ca-7f21-4a71-ba31-a00568f537b7.zip"
+    recordedArtifactZipFileName="team/vus/@browser@user_@create_reporta/%resources%/recorded-artifacts/3c775328-ddff-4ca5-ace7-790e38d5823e.zip"
     recordedResponseCode="200" recordedResponseTime="1619"
     responseSize="0" serverUid="sampledemo.neotys.com"
-    slaProfileEnabled="false" uid="c34b1fb2-6733-4089-94aa-ea02df3e7c65" useKeepAlive="true">
+    slaProfileEnabled="false" uid="5b8ff5e9-127e-4705-b560-57ec6ce128a0" useKeepAlive="true">
     <responsePageFileDescription>recorded-responses/res_99eab9ac-8345-4886-bdcf-604dd238917b.gif</responsePageFileDescription>
     <requestContentFileDescription>recorded-requests/req_99eab9ac-8345-4886-bdcf-604dd238917b.txt</requestContentFileDescription>
     <header name="Accept" value="image/png, image/svg+xml, image/*;q=0.8, */*;q=0.5"/>
@@ -596,10 +596,10 @@ Content-Type: image/gif</responseHeaders>
     linkExtractorSeveralMatchPolicy="1" linkExtractorType="6"
     method="GET" name="/media/img/colorpicker/colorpicker_submit.png"
     path="/media/img/colorpicker/colorpicker_submit.png" postType="1"
-    recordedArtifactZipFileName="team/vus/@browser@user_@create_reporta/%resources%/recorded-artifacts/94fc97ca-7f21-4a71-ba31-a00568f537b7.zip"
+    recordedArtifactZipFileName="team/vus/@browser@user_@create_reporta/%resources%/recorded-artifacts/3c775328-ddff-4ca5-ace7-790e38d5823e.zip"
     recordedResponseCode="200" recordedResponseTime="2113"
     responseSize="0" serverUid="sampledemo.neotys.com"
-    slaProfileEnabled="false" uid="82d7a53e-44f0-4a1b-9703-f5b0a67a307e" useKeepAlive="true">
+    slaProfileEnabled="false" uid="42240f53-7f60-426b-8b40-63160dd5536b" useKeepAlive="true">
     <responsePageFileDescription>recorded-responses/res_76e1aabf-8824-4136-b5cd-bc76c4544e2f.png</responsePageFileDescription>
     <requestContentFileDescription>recorded-requests/req_76e1aabf-8824-4136-b5cd-bc76c4544e2f.txt</requestContentFileDescription>
     <header name="Accept" value="image/png, image/svg+xml, image/*;q=0.8, */*;q=0.5"/>
@@ -628,10 +628,10 @@ Content-Type: image/png</responseHeaders>
     linkExtractorSeveralMatchOccurrence="1"
     linkExtractorSeveralMatchPolicy="1" linkExtractorType="6"
     method="GET" name="/scheduler" path="/scheduler" postType="1"
-    recordedArtifactZipFileName="team/vus/@browser@user_@create_reporta/%resources%/recorded-artifacts/94fc97ca-7f21-4a71-ba31-a00568f537b7.zip"
+    recordedArtifactZipFileName="team/vus/@browser@user_@create_reporta/%resources%/recorded-artifacts/3c775328-ddff-4ca5-ace7-790e38d5823e.zip"
     recordedResponseCode="200" recordedResponseTime="764"
     responseSize="0" serverUid="sampledemo.neotys.com"
-    slaProfileEnabled="false" uid="0dd3dd14-76bc-44a7-8fe1-208d415007bd" useKeepAlive="true">
+    slaProfileEnabled="false" uid="82c49f6a-0b5c-4e6d-84c1-e6c7e2488245" useKeepAlive="true">
     <responsePageFileDescription>recorded-responses/res_9e88caa1-f154-4d62-a1f5-e452c6aea8b8.gif</responsePageFileDescription>
     <requestContentFileDescription>recorded-requests/req_9e88caa1-f154-4d62-a1f5-e452c6aea8b8.txt</requestContentFileDescription>
     <header name="Accept" value="image/png, image/svg+xml, image/*;q=0.8, */*;q=0.5"/>

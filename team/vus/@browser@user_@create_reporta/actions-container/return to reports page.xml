@@ -2,6 +2,6 @@
     name="return to reports page" pacingEnd="0"
     pacingMode="MODE_NO_PACING" pacingStart="0" pacingValue="0"
     slaProfileEnabled="true" slaProfileName="DefaultSLA"
-    uid="0e50a682-5bb8-4748-8405-7a1e3a60e39e" weightsEnabled="false">
-    <weighted-embedded-action uid="382752a9-f663-44cb-bb63-d2d26dce4fd9"/>
+    uid="3f1a7958-c75d-4f71-97b2-14bd0f70a559" weightsEnabled="false">
+    <weighted-embedded-action uid="8133fe70-51fd-49bf-8705-e22bf336e0e8"/>
 </basic-logical-action-container>

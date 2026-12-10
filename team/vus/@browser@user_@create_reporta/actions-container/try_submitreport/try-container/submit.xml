@@ -2,7 +2,7 @@
     name="submit" pacingEnd="0" pacingMode="MODE_NO_PACING"
     pacingStart="0" pacingValue="0" slaProfileEnabled="true"
     slaProfileName="DefaultSLA"
-    uid="c9f5d54a-8658-42aa-b1bb-774d1195e0cd" weightsEnabled="false">
-    <weighted-embedded-action uid="57bcd0c6-f24a-498b-af64-db5c7cbd2b3c"/>
-    <weighted-embedded-action uid="9f40b352-cef7-468e-939d-9a60a9275d44"/>
+    uid="eee0ce90-4616-4f1e-9105-2a0785b84d80" weightsEnabled="false">
+    <weighted-embedded-action uid="8de879c7-5bad-4153-a111-ca3970484fdb"/>
+    <weighted-embedded-action uid="dc21a4e8-d77c-4984-b023-38e8e1954fa3"/>
 </basic-logical-action-container>
