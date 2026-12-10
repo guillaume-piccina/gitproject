@@ -1,6 +1,6 @@
 <virtual-user errorPolicy="DO_NOTHING"
     failedAssertionPolicy="DO_NOTHING" slaProfileEnabled="false"
-    type="LEGACY" uid="MyiPhoneUser_Create_reporta">
+    type="LEGACY" uid="MyiPhoneUser_Create_reportaa">
     <description>Use case  : Creating a report from the Mobile Native Application</description>
     <init-container element-number="1" execution-type="0" pacingEnd="0"
         pacingMode="MODE_NO_PACING" pacingStart="0" pacingValue="0"
@@ -12,7 +12,7 @@
         pacingMode="MODE_NO_PACING" pacingStart="0" pacingValue="0"
         slaProfileEnabled="false" weightsEnabled="false">
         <description>Elements repeated until the Virtual User stops.</description>
-        <weighted-embedded-action uid="6e997d31-2c83-45f3-beba-628d7819bb26"/>
+        <weighted-embedded-action uid="f2f3c5fe-f362-46a3-9df3-9e7df4bfe688"/>
     </actions-container>
     <end-container element-number="1" execution-type="0" pacingEnd="0"
         pacingMode="MODE_NO_PACING" pacingStart="0" pacingValue="0"
