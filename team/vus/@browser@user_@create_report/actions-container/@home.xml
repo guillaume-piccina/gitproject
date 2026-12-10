@@ -2,7 +2,7 @@
     name="Home" pacingEnd="0" pacingMode="MODE_NO_PACING"
     pacingStart="0" pacingValue="0" slaProfileEnabled="true"
     slaProfileName="DefaultSLA"
-    uid="0cfb357c-15c1-4717-a0e4-437094dcc304" weightsEnabled="false">
-    <weighted-embedded-action uid="e7f18fda-70f3-4712-bc05-2354de3ae368"/>
-    <weighted-embedded-action uid="84d3ea7f-a1bc-4f17-bf4b-31cc48c538e3"/>
+    uid="56b27edd-be7a-4ee6-801a-dd52865fd90f" weightsEnabled="false">
+    <weighted-embedded-action uid="42cf562e-7969-4810-adc0-6525f49b9dfb"/>
+    <weighted-embedded-action uid="77891e8c-b27c-4b70-800c-b16218d89382"/>
 </basic-logical-action-container>

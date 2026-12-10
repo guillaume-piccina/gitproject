@@ -1,6 +1,6 @@
 <me-host browserBasedSupport="false" citrixSupport="false"
     loadWeight="1" sapSupport="false" standalone="false"
-    supportWANEmulation="false" uid="localhost" version="2026.3.0;build=20261008-2499">
+    supportWANEmulation="false" uid="localhost" version="2026.3.0;build=20261124-5466">
     <!--****** LG NETWORK INTERFACES ******-->
     <lg-networkiface description="en7" enabled="false"
         isLoopBack="false" name="en7">
